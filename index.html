@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard de Telemetría</title>
+
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Dashboard de Telemetría en Tiempo Real</h1>
+
+  <div class="card">
+
+    <div class="info">
+      <div class="box">
+        <h2>Temperatura Actual</h2>
+        <p id="tempActual">-- °C</p>
+      </div>
+
+      <div class="box">
+        <h2>Promedio</h2>
+        <p id="promedio">-- °C</p>
+      </div>
+
+      <div class="box">
+        <h2>Última Hora</h2>
+        <p id="ultimaHora">--:--</p>
+      </div>
+    </div>
+
+    <canvas id="grafica"></canvas>
+
+  </div>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+
+</body>
+</html>

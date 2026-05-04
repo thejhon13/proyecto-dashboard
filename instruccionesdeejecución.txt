@@ -1,0 +1,37 @@
+# Instrucciones de Ejecución
+
+1. Ingresar al repositorio del proyecto en GitHub y descargar los archivos fuente o clonarlo en el equipo local.
+
+```bash
+git clone URL_DEL_REPOSITORIO
+```
+
+2. Verificar que dentro de la carpeta del proyecto se encuentren los siguientes archivos:
+
+* index.html
+* style.css
+* script.js
+
+3. Abrir la carpeta del proyecto en Visual Studio Code o cualquier editor de código.
+
+4. Verificar conexión a internet, ya que la librería Chart.js se carga desde un CDN externo y es necesaria para mostrar la gráfica correctamente.
+
+5. Ejecutar el archivo principal `index.html`.
+
+Se puede hacer de dos formas:
+
+* Doble clic sobre el archivo para abrirlo en el navegador
+* Usar la extensión Live Server en Visual Studio Code (recomendado)
+
+```text
+Click derecho → Open with Live Server
+```
+
+6. Al iniciar, el sistema comenzará automáticamente a:
+
+* Generar una temperatura aleatoria cada 5 segundos
+* Obtener la hora actual del sistema
+* Actualizar las tarjetas informativas
+* Actualizar la gráfica en tiempo real con Chart.js
+
+7. Como resultado, se visualizará un dashboard web con monitoreo en tiempo real de datos telemétricos simulados.
